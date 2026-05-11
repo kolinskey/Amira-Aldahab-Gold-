@@ -1,199 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Premium 24K Gold Jewelry & Investment Bullion - Amira Aldahab Gold">
-    <title>AMIRA ALDAHAB GOLD • Pure Luxury</title>
-    
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-    
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap');
-        
-        body { font-family: 'Inter', sans-serif; }
-        .heading-font { font-family: 'Playfair Display', serif; }
-        
-        .product-card {
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        .product-card:hover {
-            transform: translateY(-12px);
-            box-shadow: 0 25px 50px -12px rgb(212 175 55 / 0.25);
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mr Beast Foundation | Grant Application</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-zinc-950 text-white">
+<body class="bg-gray-50">
 
-    <!-- HEADER -->
-    <header class="sticky top-0 z-50 border-b border-zinc-800 bg-zinc-950/80 backdrop-blur-lg">
-        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
-            <div class="flex items-center gap-3">
-                <div class="w-10 h-10 bg-amber-400 rounded-full flex items-center justify-center text-zinc-950 font-bold text-3xl">A</div>
-                <div>
-                    <span class="heading-font text-3xl tracking-tight">AMIRA ALDAHAB</span>
-                    <span class="block text-amber-400 text-xs -mt-1 tracking-widest">GOLD</span>
-                </div>
-            </div>
-            
-            <nav class="hidden md:flex gap-10 text-sm uppercase tracking-widest">
-                <a href="#jewelry" class="hover:text-amber-400">Jewelry</a>
-                <a href="#bullion" class="hover:text-amber-400">Bullion</a>
-                <a href="#" class="hover:text-amber-400">Collections</a>
-            </nav>
-
-            <a href="https://wa.me/234XXXXXXXXXX" target="_blank"
-               class="px-6 py-3 bg-amber-400 hover:bg-amber-300 text-zinc-950 font-semibold rounded-full flex items-center gap-2">
-                <i class="fa-brands fa-whatsapp text-xl"></i>
-                <span>WhatsApp</span>
-            </a>
-        </div>
-    </header>
-
-    <!-- HERO -->
-    <section class="min-h-screen bg-cover bg-center flex items-center relative" 
-             style="background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)), url('https://picsum.photos/id/1015/2000/1200');">
-        <div class="max-w-4xl mx-auto text-center px-6">
-            <h1 class="heading-font text-6xl md:text-7xl lg:text-8xl font-bold leading-none mb-6 tracking-tighter">
-                TIMELESS GOLD.<br>EXQUISITE CRAFTSMANSHIP.
-            </h1>
-            <p class="text-xl text-zinc-300 max-w-lg mx-auto mb-10">
-                Click any piece to instantly connect with our sales expert on WhatsApp.
-            </p>
-            <div class="flex justify-center gap-4">
-                <a href="#jewelry" 
-                   class="px-8 py-4 bg-white text-zinc-900 font-semibold rounded-2xl hover:bg-amber-400 transition-colors">
-                    Shop Jewelry
-                </a>
-                <a href="#bullion" 
-                   class="px-8 py-4 border border-amber-400 text-amber-400 hover:bg-amber-400 hover:text-zinc-900 font-semibold rounded-2xl transition-colors">
-                    Investment Bullion
-                </a>
-            </div>
-        </div>
+  <!-- LANDING PAGE -->
+  <div id="landingPage" class="min-h-screen">
+    <section class="bg-gradient-to-br from-emerald-800 to-teal-900 text-white py-28">
+      <div class="max-w-4xl mx-auto text-center px-6">
+        <h1 class="text-5xl md:text-6xl font-bold mb-4">Mr Beast Foundation</h1>
+        <p class="text-2xl text-emerald-100 mb-12">Empowering Lives • Transforming Communities</p>
+        
+        <button onclick="showGoogleForm()" 
+                class="bg-white text-emerald-800 hover:bg-emerald-50 font-semibold text-xl px-12 py-6 rounded-2xl transition-all shadow-xl">
+          Fill Grant Application
+        </button>
+      </div>
     </section>
+  </div>
 
-    <!-- JEWELRY SECTION -->
-    <section id="jewelry" class="max-w-7xl mx-auto px-6 py-20">
-        <div class="text-center mb-12">
-            <span class="uppercase tracking-widest text-amber-400 text-sm">Investment Grade</span>
-            <h2 class="heading-font text-5xl font-bold">Exquisite Gold Jewelry</h2>
-        </div>
-        <div id="jewelry-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8"></div>
-    </section>
+  <!-- GOOGLE FORM PAGE -->
+  <div id="formPage" class="hidden min-h-screen bg-gray-50 py-8">
+    <div class="max-w-4xl mx-auto px-6">
+      <button onclick="backToHome()" 
+              class="mb-6 text-emerald-600 hover:text-emerald-700 font-medium flex items-center gap-2">
+        ← Back to Home
+      </button>
+      
+      <h1 class="text-3xl font-bold mb-6 text-center">Grant Application</h1>
+      
+      <div class="bg-white rounded-3xl shadow-2xl p-4 md:p-8">
+        <iframe id="googleFormIframe" 
+                width="100%" 
+                height="850px"
+                frameborder="0" 
+                marginheight="0" 
+                marginwidth="0">
+        </iframe>
+      </div>
+    </div>
+  </div>
 
-    <!-- BULLION SECTION -->
-    <section id="bullion" class="bg-zinc-900 py-20">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center mb-12">
-                <span class="uppercase tracking-widest text-amber-400 text-sm">Pure Investment</span>
-                <h2 class="heading-font text-5xl font-bold">Gold Bullion Bars</h2>
-            </div>
-            <div id="bullion-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8"></div>
-        </div>
-    </section>
+  <!-- SUCCESS SCREEN -->
+  <div id="successScreen" class="hidden min-h-screen bg-gray-50 flex items-center justify-center px-6">
+    <div class="max-w-md w-full bg-white rounded-3xl shadow-2xl p-12 text-center">
+      <div class="mx-auto w-28 h-28 bg-emerald-100 rounded-full flex items-center justify-center mb-8">
+        <span class="text-7xl">✅</span>
+      </div>
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">
+        Your form has been successfully submitted
+      </h2>
+      <p class="text-gray-600 text-lg mb-10">
+        Thank you! Mr Beast Foundation has received your grant application.
+      </p>
+      <button onclick="openWhatsApp()" 
+              class="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-4 px-10 rounded-2xl text-lg flex items-center gap-3 mx-auto">
+        💬 Chat Management
+      </button>
+    </div>
+  </div>
 
-    <script>
-        // CHANGE THIS TO YOUR REAL WHATSAPP NUMBER (with country code)
-        const WHATSAPP_NUMBER = "234XXXXXXXXXX";
+  <script>
+    let loadCount = 0;
+    const iframe = document.getElementById('googleFormIframe');
 
-        const jewelryProducts = [
-            {
-                name: "Nebü 24K Gold Pendant",
-                price: "$2,850",
-                weight: "1 oz .9999 Fine",
-                img: "https://picsum.photos/id/201/600/600"
-            },
-            {
-                name: "22K Gold Chain Necklace",
-                price: "$1,650",
-                weight: "18g",
-                img: "https://picsum.photos/id/237/600/600"
-            },
-            {
-                name: "24K Gold Hoop Earrings",
-                price: "$980",
-                weight: "10g",
-                img: "https://picsum.photos/id/251/600/600"
-            },
-            {
-                name: "22K Gold Bangle Bracelet",
-                price: "$2,450",
-                weight: "35g",
-                img: "https://picsum.photos/id/180/600/600"
-            },
-            {
-                name: "24K Gold Signet Ring",
-                price: "$1,295",
-                weight: "12g",
-                img: "https://picsum.photos/id/866/600/600"
-            }
-        ];
+    function showGoogleForm() {
+      loadCount = 0;                    // Reset counter every time
+      iframe.src = "https://forms.gle/5sLiNjAjZPS6Gk7g9";   // Reload fresh form
+      document.getElementById('landingPage').classList.add('hidden');
+      document.getElementById('formPage').classList.remove('hidden');
+    }
 
-        const bullionProducts = [
-            {
-                name: "1 oz Gold Bar (PAMP Suisse or Equivalent)",
-                price: "$2,850",
-                weight: "1 oz .9999 Fine",
-                img: "https://picsum.photos/id/870/600/600"
-            },
-            {
-                name: "10 Gram Gold Bar",
-                price: "$1,050",
-                weight: "10g .9999 Fine",
-                img: "https://picsum.photos/id/1015/600/600"
-            },
-            {
-                name: "50 Gram Gold Bar",
-                price: "$4,650",
-                weight: "50g .9999 Fine",
-                img: "https://picsum.photos/id/106/600/600"
-            },
-            {
-                name: "100 Gram Gold Bar",
-                price: "$9,150",
-                weight: "100g .9999 Fine",
-                img: "https://picsum.photos/id/133/600/600"
-            },
-            {
-                name: "1 Kilo Gold Bar",
-                price: "$89,500",
-                weight: "1000g .9999 Fine",
-                img: "https://picsum.photos/id/201/600/600"
-            }
-        ];
+    function backToHome() {
+      resetIframe();
+      document.getElementById('formPage').classList.add('hidden');
+      document.getElementById('landingPage').classList.remove('hidden');
+    }
 
-        function createProductCard(product) {
-            const card = document.createElement('div');
-            card.className = `product-card bg-zinc-900 rounded-3xl overflow-hidden cursor-pointer border border-zinc-800 hover:border-amber-400`;
-            card.innerHTML = `
-                <div class="relative">
-                    <img src="${product.img}" alt="${product.name}" class="w-full aspect-square object-cover">
-                    <div class="absolute top-4 right-4 bg-black/70 text-xs px-3 py-1 rounded-full backdrop-blur">
-                        ${product.weight}
-                    </div>
-                </div>
-                <div class="p-6">
-                    <h3 class="font-semibold text-lg leading-tight">${product.name}</h3>
-                    <p class="text-3xl font-bold text-amber-400 mt-3">${product.price}</p>
-                    <p class="text-xs text-emerald-400 mt-4 flex items-center gap-1">
-                        <i class="fa-solid fa-check"></i> In Stock • Certified
-                    </p>
-                </div>
-            `;
-            
-            card.addEventListener('click', () => {
-                const message = encodeURIComponent(`Hello, I'm interested in "${product.name}" priced at ${product.price}. Please provide more details.`);
-                window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`, '_blank');
-            });
-            
-            return card;
-        }
+    function showSuccessScreen() {
+      resetIframe();
+      document.getElementById('formPage').classList.add('hidden');
+      document.getElementById('successScreen').classList.remove('hidden');
+    }
 
-        // Render products
-        document.getElementById('jewelry-grid').append(...jewelryProducts.map(createProductCard));
-        document.getElementById('bullion-grid').append(...bullionProducts.map(createProductCard));
-    </script>
+    function resetIframe() {
+      iframe.src = "";   // Clear iframe to prevent old loads
+    }
+
+    // Open WhatsApp
+    function openWhatsApp() {
+      window.open("https://wa.me/13372925542", "_blank");
+    }
+
+    // Auto-detect submission
+    iframe.onload = function() {
+      loadCount++;
+      if (loadCount >= 2) {
+        setTimeout(() => {
+          showSuccessScreen();
+        }, 1000);        // Increased delay for reliability
+      }
+    };
+  </script>
 </body>
 </html>
